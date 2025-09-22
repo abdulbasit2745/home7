@@ -1,4 +1,3 @@
-// src/app/page.tsx
 import React from 'react';
 import Image from 'next/image';
 import { Lightbulb, Rocket, Users } from 'lucide-react'; // Assuming you install lucide-react for icons
@@ -125,7 +124,7 @@ const HomePage = () => {
             Ready to Start Your Next Project?
           </h2>
           <p className="text-xl md:text-2xl mb-10 opacity-90 max-w-3xl mx-auto">
-            Let's discuss how our expertise can help bring your ideas to life.
+            Lets discuss how our expertise can help bring your ideas to life.
           </p>
           <button className="bg-white text-blue-700 hover:bg-gray-100 font-bold py-4 px-10 rounded-full shadow-xl transition duration-300 ease-in-out transform hover:-translate-y-1 text-lg">
             Get a Free Consultation
